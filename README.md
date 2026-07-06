@@ -1,17 +1,17 @@
 # HireSense AI - Intelligent Resume Screening & ATS Platform
 
-HireSense AI is an enterprise-grade, full-stack Intelligent Resume Screening & Applicant Tracking System (ATS). It leverages the **Google Gemini Pro** model via the official `@google/genai` TypeScript SDK to deliver automated resume parsing, semantic Job Description (JD) matching, interactive Candidate Digital Twins, multi-dimension Resume Truthfulness Auditing, and interactive, real-time AI Technical Interviews.
+HireSense AI is an enterprise-grade, full-stack Intelligent Resume Screening & Applicant Tracking System (ATS). It leverages the **Google Gemini Pro** model via the official `@google/genai` TypeScript SDK to deliver automated resume parsing, semantic Job Description (JD) matching, interactive Candidate Digital Twins, multi-dimensional Resume Truthfulness Auditing, and interactive, real-time AI Technical Interviews.
 
 ---
 
-## 🚀 Key Modules & Capabilities
+## Key Modules & Capabilities
 
 ### 1. Advanced AI Resume Parsing (`ParsedResume`)
 - **Semantic Data Extraction**: Extracts contact details, education, professional experiences, structured skill categories, projects, certifications, publications, and honors directly from text-based resumes.
 - **Dynamic Skill Taxonomy**: Auto-categorizes extracted skills into structural domains (e.g., Programming Languages, Frontend Frameworks, Cloud Infrastructures).
 
 ### 2. Multi-Dimensional ATS Scoring & Deep Insights
-- **Heuristic Weighted Matrix**: Generates granular scores out of 100 on critical criteria including:
+- **Heuristic Weighted Matrix**: Generates granular scores out of 100 on critical criteria, including:
   - Skill and Experience Match
   - Project Quality & GitHub Presence
   - Education Level & Keyword Densities
@@ -40,7 +40,7 @@ HireSense AI is an enterprise-grade, full-stack Intelligent Resume Screening & A
 
 ---
 
-## 🛠️ Technical Architecture & Stack
+##  Technical Architecture & Stack
 
 - **Frontend**: Single Page Application built using **React 19** and **Vite 6**.
 - **Backend**: Robust server using **Express 4** with automated TypeScript stripping via `tsx`.
@@ -51,7 +51,7 @@ HireSense AI is an enterprise-grade, full-stack Intelligent Resume Screening & A
 
 ---
 
-## 📁 Directory Structure
+##  Directory Structure
 
 ```bash
 ├── server.ts                 # Full-stack Express server containing AI & state routes
@@ -76,7 +76,7 @@ HireSense AI is an enterprise-grade, full-stack Intelligent Resume Screening & A
 
 ---
 
-## 💻 Local Installation & Setup
+##  Local Installation & Setup
 
 ### 1. Prerequisites
 Ensure you have **Node.js** (v18 or higher) and **npm** installed on your machine.
