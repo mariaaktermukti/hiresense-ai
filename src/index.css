@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Overriding default slate colors with dark zinc shades for high density theme */
+  --color-slate-50: #020202;       /* Body / Workspace Background */
+  --color-slate-100: #09090b;      /* Sidebar / Card Secondary Background */
+  --color-slate-200: #1f1f22;      /* Thin Borders */
+  --color-slate-300: #27272a;      /* Thick Borders / Input Borders */
+  --color-slate-400: #52525b;      /* Muted text */
+  --color-slate-500: #71717a;      /* Muted/Secondary text */
+  --color-slate-600: #a1a1aa;      /* Body / Paragraph text */
+  --color-slate-700: #d4d4d8;      /* Secondary Headings */
+  --color-slate-800: #e4e4e7;      /* Primary labels */
+  --color-slate-900: #fafafa;      /* Pure white headings */
+  --color-slate-950: #ffffff;
+
+  /* Overriding white to deep zinc black */
+  --color-white: #09090b;          /* Grid Cards, Headers, Main Containers */
+
+  /* Overriding default indigo to blue/sky high-contrast accents */
+  --color-indigo-50: #0c1a30;      /* Button hover BG / alert BG */
+  --color-indigo-100: #1d3557;     /* Accent borders */
+  --color-indigo-600: #3b82f6;     /* Active blue links / Main CTA button */
+  --color-indigo-700: #60a5fa;     /* Secondary blue active state */
+  --color-indigo-800: #93c5fd;     /* Very bright active accent */
+
+  /* Overriding status badges to deep dark theme combinations */
+  --color-emerald-50: #052e16;
+  --color-emerald-100: #14532d;
+  --color-emerald-600: #4ade80;
+  --color-emerald-700: #34d399;
+
+  --color-amber-50: #451a03;
+  --color-amber-100: #78350f;
+  --color-amber-600: #f59e0b;
+  --color-amber-700: #fbbf24;
+
+  --color-red-50: #450a0a;
+  --color-red-100: #7f1d1d;
+  --color-red-600: #f87171;
+  --color-red-700: #fca5a5;
+
+  --color-sky-50: #082f49;
+  --color-sky-100: #0c4a6e;
+  --color-sky-600: #38bdf8;
+  --color-sky-700: #7dd3fc;
+}
+
+/* Global design refinements to lock in the dark theme and high-density spacing */
+html, body {
+  background-color: #020202 !important;
+  color: #d4d4d8 !important;
+  min-height: 100%;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020202;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Input, select, textarea overrides to prevent default system light-styling */
+input, select, textarea {
+  background-color: #09090b !important;
+  color: #fafafa !important;
+  border-color: #27272a !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 1px #3b82f6 !important;
+}
+
+/* Neutralize standard table dividers for a crisp tech grid appearance */
+table {
+  border-color: #1f1f22 !important;
+}
+
+thead {
+  background-color: #020202 !important;
+  border-color: #27272a !important;
+}
+
+th {
+  color: #71717a !important;
+  border-bottom-width: 1px !important;
+  border-color: #1f1f22 !important;
+}
+
+/* Custom buttons and tabs aesthetic tweaks */
+button {
+  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
